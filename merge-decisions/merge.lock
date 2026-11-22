@@ -5398,6 +5398,7 @@
       "https://anilist.co/anime/20728",
       "https://anime-planet.com/anime/nisekoi-ova",
       "https://animecountdown.com/50592",
+      "https://animenewsnetwork.com/encyclopedia/anime.php?id=16607",
       "https://anisearch.com/anime/9655",
       "https://kitsu.app/anime/8490",
       "https://livechart.me/anime/554",
@@ -49239,7 +49240,6 @@
       "https://animecountdown.com/1213059",
       "https://anisearch.com/anime/14807",
       "https://kitsu.app/anime/42536",
-      "https://myanimelist.net/anime/40147",
       "https://simkl.com/anime/1213059"
     ],
     [
@@ -53323,7 +53323,7 @@
     [
       "https://anidb.net/anime/15634",
       "https://anilist.co/anime/121176",
-      "https://anime-planet.com/anime/ascendance-of-a-bookworm-season-3",
+      "https://anime-planet.com/anime/ascendance-of-a-bookworm-season-3-ill-do-anything-to-become-a-librarian",
       "https://animecountdown.com/1406099",
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=24606",
       "https://anisearch.com/anime/15391",
@@ -71315,7 +71315,7 @@
     [
       "https://anidb.net/anime/17824",
       "https://anilist.co/anime/160275",
-      "https://anime-planet.com/anime/made-in-abyss-movie-mezameru-shinpi",
+      "https://anime-planet.com/anime/made-in-abyss-awakening-mystery",
       "https://animecountdown.com/2076802",
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=37372",
       "https://anisearch.com/anime/18119",
@@ -79236,7 +79236,7 @@
     [
       "https://anidb.net/anime/18653",
       "https://anilist.co/anime/177704",
-      "https://anime-planet.com/anime/mashle-magic-muscles-season-3",
+      "https://anime-planet.com/anime/mashle-magic-and-muscles-season-3",
       "https://animecountdown.com/2475640",
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=32765",
       "https://anisearch.com/anime/19288",
@@ -89154,7 +89154,7 @@
     [
       "https://anidb.net/anime/19715",
       "https://anilist.co/anime/203710",
-      "https://anime-planet.com/anime/wei-miao-rensheng",
+      "https://anime-planet.com/anime/reborn-as-a-cat",
       "https://animecountdown.com/2932222",
       "https://anisearch.com/anime/21028",
       "https://kitsu.app/anime/50198",
@@ -89805,7 +89805,9 @@
       "https://anilist.co/anime/204561",
       "https://anime-planet.com/anime/mahou-no-princess-minky-momo-akogare-no-yume-e-magokoro-no-duo",
       "https://animecountdown.com/2975262",
+      "https://animenewsnetwork.com/encyclopedia/anime.php?id=38814",
       "https://anisearch.com/anime/21139",
+      "https://kitsu.app/anime/50997",
       "https://livechart.me/anime/13449",
       "https://myanimelist.net/anime/63167",
       "https://simkl.com/anime/2975262"
@@ -93929,8 +93931,18 @@
     ],
     [
       "https://anidb.net/anime/20536",
+      "https://anime-planet.com/anime/spy-x-family-movie-2",
+      "https://anisearch.com/anime/22096",
       "https://livechart.me/anime/13896",
       "https://myanimelist.net/anime/65351"
+    ],
+    [
+      "https://anidb.net/anime/20543",
+      "https://anilist.co/anime/219752",
+      "https://animenewsnetwork.com/encyclopedia/anime.php?id=40926",
+      "https://anisearch.com/anime/22102",
+      "https://livechart.me/anime/13897",
+      "https://myanimelist.net/anime/65362"
     ],
     [
       "https://anidb.net/anime/2056",
@@ -190953,7 +190965,8 @@
     ],
     [
       "https://anilist.co/anime/178356",
-      "https://kitsu.app/anime/50780"
+      "https://kitsu.app/anime/50780",
+      "https://myanimelist.net/anime/65439"
     ],
     [
       "https://anilist.co/anime/178373",
@@ -191546,6 +191559,7 @@
     [
       "https://anilist.co/anime/1790",
       "https://anime-planet.com/anime/tactical-roar-special",
+      "https://anisearch.com/anime/5100",
       "https://kitsu.app/anime/1610",
       "https://livechart.me/anime/8149",
       "https://myanimelist.net/anime/1790"
@@ -199777,12 +199791,23 @@
       "https://myanimelist.net/anime/65318"
     ],
     [
+      "https://anilist.co/anime/219498",
+      "https://myanimelist.net/anime/64295"
+    ],
+    [
       "https://anilist.co/anime/2198",
       "https://anime-planet.com/anime/ah-my-goddess-flights-of-fancy-specials",
       "https://anisearch.com/anime/9910",
       "https://kitsu.app/anime/780",
       "https://livechart.me/anime/5408",
       "https://myanimelist.net/anime/2198"
+    ],
+    [
+      "https://anilist.co/anime/219904",
+      "https://anime-planet.com/anime/rezero-starting-life-in-another-world-season-5",
+      "https://anisearch.com/anime/22101",
+      "https://livechart.me/anime/13901",
+      "https://myanimelist.net/anime/65450"
     ],
     [
       "https://anilist.co/anime/2206",
@@ -232302,6 +232327,10 @@
       "https://myanimelist.net/anime/3063"
     ],
     [
+      "https://animenewsnetwork.com/encyclopedia/anime.php?id=40945",
+      "https://myanimelist.net/anime/65425"
+    ],
+    [
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=4097",
       "https://anisearch.com/anime/7",
       "https://myanimelist.net/anime/4164"
@@ -237884,8 +237913,7 @@
     ],
     [
       "https://anisearch.com/anime/21410",
-      "https://kitsu.app/anime/49516",
-      "https://myanimelist.net/anime/60834"
+      "https://kitsu.app/anime/49516"
     ],
     [
       "https://anisearch.com/anime/21417",
@@ -241082,8 +241110,7 @@
       "https://myanimelist.net/anime/63727"
     ],
     [
-      "https://kitsu.app/anime/50602",
-      "https://myanimelist.net/anime/63354"
+      "https://kitsu.app/anime/50602"
     ],
     [
       "https://kitsu.app/anime/50603"
@@ -241297,8 +241324,7 @@
       "https://myanimelist.net/anime/63806"
     ],
     [
-      "https://livechart.me/anime/13537",
-      "https://myanimelist.net/anime/64211"
+      "https://livechart.me/anime/13537"
     ],
     [
       "https://livechart.me/anime/13584",
@@ -241314,6 +241340,10 @@
     [
       "https://livechart.me/anime/13814",
       "https://myanimelist.net/anime/65023"
+    ],
+    [
+      "https://livechart.me/anime/13871",
+      "https://myanimelist.net/anime/65196"
     ],
     [
       "https://myanimelist.net/anime/57187",
