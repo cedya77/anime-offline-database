@@ -89465,7 +89465,7 @@
     [
       "https://anidb.net/anime/19751",
       "https://anilist.co/anime/203275",
-      "https://anime-planet.com/anime/demons-crest",
+      "https://anime-planet.com/anime/devils-crest",
       "https://animecountdown.com/2953770",
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=38097",
       "https://anisearch.com/anime/21051",
@@ -93683,6 +93683,7 @@
     ],
     [
       "https://anidb.net/anime/20422",
+      "https://anime-planet.com/anime/mushoku-tensei-jobless-reincarnation-3rd-season-part-ii",
       "https://anisearch.com/anime/21990",
       "https://livechart.me/anime/13827"
     ],
@@ -93717,6 +93718,15 @@
       "https://anidb.net/anime/20434",
       "https://anisearch.com/anime/22032",
       "https://livechart.me/anime/13835"
+    ],
+    [
+      "https://anidb.net/anime/20439",
+      "https://anilist.co/anime/199353",
+      "https://anime-planet.com/anime/dawang-raoming-3",
+      "https://anisearch.com/anime/22005",
+      "https://kitsu.app/anime/51152",
+      "https://livechart.me/anime/13854",
+      "https://myanimelist.net/anime/60597"
     ],
     [
       "https://anidb.net/anime/2044",
@@ -93943,6 +93953,11 @@
       "https://anisearch.com/anime/22102",
       "https://livechart.me/anime/13897",
       "https://myanimelist.net/anime/65362"
+    ],
+    [
+      "https://anidb.net/anime/20557",
+      "https://livechart.me/anime/13941",
+      "https://myanimelist.net/anime/65495"
     ],
     [
       "https://anidb.net/anime/2056",
@@ -161227,7 +161242,7 @@
     [
       "https://anidb.net/anime/9950",
       "https://anilist.co/anime/20371",
-      "https://anime-planet.com/anime/sekai-ichi-hatsukoi-yokozawa-takafumi-no-baai",
+      "https://anime-planet.com/anime/sekai-ichi-hatsukoi-worlds-greatest-first-love-the-case-of-takafumi-yokozawa",
       "https://animecountdown.com/46030",
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=14912",
       "https://anisearch.com/anime/9074",
@@ -164848,12 +164863,6 @@
       "https://anime-planet.com/anime/migimimi-sleep-tight-escape-from-tsuki-no-uragawa-zoo",
       "https://kitsu.app/anime/40727",
       "https://myanimelist.net/anime/35263"
-    ],
-    [
-      "https://anilist.co/anime/103549",
-      "https://anime-planet.com/anime/nanumu-no-ie",
-      "https://kitsu.app/anime/13813",
-      "https://myanimelist.net/anime/35277"
     ],
     [
       "https://anilist.co/anime/103575",
@@ -178234,8 +178243,7 @@
       "https://anilist.co/anime/137710",
       "https://anime-planet.com/anime/jiu-wo",
       "https://anisearch.com/anime/19534",
-      "https://myanimelist.net/anime/59380",
-      "https://myanimelist.net/anime/63451"
+      "https://myanimelist.net/anime/59380"
     ],
     [
       "https://anilist.co/anime/137715",
@@ -195435,11 +195443,6 @@
       "https://kitsu.app/anime/50183"
     ],
     [
-      "https://anilist.co/anime/199353",
-      "https://anime-planet.com/anime/dawang-raoming-3",
-      "https://myanimelist.net/anime/60597"
-    ],
-    [
       "https://anilist.co/anime/199354",
       "https://anime-planet.com/anime/deviant-rally-for-pally",
       "https://kitsu.app/anime/50046",
@@ -197960,7 +197963,7 @@
     ],
     [
       "https://anilist.co/anime/210482",
-      "https://anime-planet.com/anime/jojos-bizarre-adventure-steel-ball-run-2nd-stage",
+      "https://anime-planet.com/anime/jojos-bizarre-adventure-steel-ball-run-2nd-and-3rd-stage",
       "https://myanimelist.net/anime/63825"
     ],
     [
@@ -199810,6 +199813,14 @@
       "https://myanimelist.net/anime/65450"
     ],
     [
+      "https://anilist.co/anime/219924",
+      "https://myanimelist.net/anime/65451"
+    ],
+    [
+      "https://anilist.co/anime/220124",
+      "https://myanimelist.net/anime/65464"
+    ],
+    [
       "https://anilist.co/anime/2206",
       "https://anime-planet.com/anime/galaxy-angel-z-special",
       "https://anisearch.com/anime/8423",
@@ -201270,13 +201281,6 @@
       "https://myanimelist.net/anime/5501"
     ],
     [
-      "https://anilist.co/anime/5539",
-      "https://anime-planet.com/anime/blassreiter-navigator",
-      "https://anisearch.com/anime/7209",
-      "https://kitsu.app/anime/4142",
-      "https://myanimelist.net/anime/5539"
-    ],
-    [
       "https://anilist.co/anime/5584",
       "https://anime-planet.com/anime/new-dream-hunter-rem-setsuriku-no-mudenmekyu",
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=3474",
@@ -201899,6 +201903,13 @@
       "https://kitsu.app/anime/4698",
       "https://livechart.me/anime/7925",
       "https://myanimelist.net/anime/6748"
+    ],
+    [
+      "https://anilist.co/anime/6749",
+      "https://anime-planet.com/anime/the-prince-of-tennis-the-band-of-princes-film-kick-the-future",
+      "https://anisearch.com/anime/6214",
+      "https://kitsu.app/anime/4699",
+      "https://myanimelist.net/anime/6749"
     ],
     [
       "https://anilist.co/anime/6759",
@@ -205614,7 +205625,7 @@
       "https://myanimelist.net/anime/54062"
     ],
     [
-      "https://anime-planet.com/anime/aria-the-scarlet-ammo-short-anime",
+      "https://anime-planet.com/anime/aria-the-scarlet-ammo-corto",
       "https://livechart.me/anime/13603"
     ],
     [
@@ -206651,6 +206662,12 @@
       "https://anisearch.com/anime/13995",
       "https://kitsu.app/anime/49127",
       "https://myanimelist.net/anime/58974"
+    ],
+    [
+      "https://anime-planet.com/anime/blassreiter-navigator",
+      "https://anisearch.com/anime/7209",
+      "https://kitsu.app/anime/4142",
+      "https://myanimelist.net/anime/5539"
     ],
     [
       "https://anime-planet.com/anime/blazblue-alter-memory-specials",
@@ -218458,6 +218475,11 @@
       "https://myanimelist.net/anime/30975"
     ],
     [
+      "https://anime-planet.com/anime/nanumu-no-ie",
+      "https://kitsu.app/anime/13813",
+      "https://myanimelist.net/anime/35277"
+    ],
+    [
       "https://anime-planet.com/anime/nanzoya",
       "https://kitsu.app/anime/49321",
       "https://myanimelist.net/anime/57062"
@@ -220549,6 +220571,10 @@
       "https://anime-planet.com/anime/pop-in-q-dance-mv",
       "https://kitsu.app/anime/41900",
       "https://myanimelist.net/anime/38054"
+    ],
+    [
+      "https://anime-planet.com/anime/pop-pap-polters",
+      "https://livechart.me/anime/13537"
     ],
     [
       "https://anime-planet.com/anime/pop-team-epic-specials",
@@ -225085,12 +225111,6 @@
       "https://kitsu.app/anime/10506",
       "https://livechart.me/anime/8178",
       "https://myanimelist.net/anime/29697"
-    ],
-    [
-      "https://anime-planet.com/anime/the-prince-of-tennis-the-band-of-princes-film-kick-the-future",
-      "https://anisearch.com/anime/6214",
-      "https://kitsu.app/anime/4699",
-      "https://myanimelist.net/anime/6749"
     ],
     [
       "https://anime-planet.com/anime/the-promised-neverland-2nd-season-tokubetsu-hen-michishirube",
@@ -232282,6 +232302,10 @@
       "https://myanimelist.net/anime/64835"
     ],
     [
+      "https://animenewsnetwork.com/encyclopedia/anime.php?id=40534",
+      "https://myanimelist.net/anime/65013"
+    ],
+    [
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=4056",
       "https://anisearch.com/anime/2276",
       "https://myanimelist.net/anime/2328"
@@ -232325,6 +232349,11 @@
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=4078",
       "https://anisearch.com/anime/912",
       "https://myanimelist.net/anime/3063"
+    ],
+    [
+      "https://animenewsnetwork.com/encyclopedia/anime.php?id=40857",
+      "https://livechart.me/anime/13938",
+      "https://myanimelist.net/anime/65422"
     ],
     [
       "https://animenewsnetwork.com/encyclopedia/anime.php?id=40945",
@@ -241322,9 +241351,6 @@
     [
       "https://livechart.me/anime/13465",
       "https://myanimelist.net/anime/63806"
-    ],
-    [
-      "https://livechart.me/anime/13537"
     ],
     [
       "https://livechart.me/anime/13584",
